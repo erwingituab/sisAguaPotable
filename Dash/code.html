@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sistema de Agua Potable</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#14979B",
+                        "background-light": "#F3F4F6",
+                        "background-dark": "#1F2937",
+                        "card-light": "#FFFFFF",
+                        "card-dark": "#374151",
+                        "text-light": "#111827",
+                        "text-dark": "#F9FAFB",
+                        "border-light": "#D1D5DB",
+                        "border-dark": "#4B5563",
+                    },
+                    fontFamily: {
+                        display: ["Roboto", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="flex flex-col min-h-screen" id="root">
+<header class="bg-primary shadow-md">
+<div class="container mx-auto px-4 py-4 flex justify-between items-center">
+<h1 class="text-xl font-bold text-white">SISTEMA DE AGUA POTABLE</h1>
+<div class="flex items-center space-x-4">
+<button class="text-white">
+<span class="material-icons">notifications</span>
+</button>
+<button class="text-white">
+<span class="material-icons">settings</span>
+</button>
+<div class="relative">
+<button class="flex items-center text-white">
+<span class="material-icons">account_circle</span>
+<span class="ml-2">administrador</span>
+<span class="material-icons">arrow_drop_down</span>
+</button>
+<div class="absolute right-0 mt-2 w-48 bg-card-light dark:bg-card-dark rounded-md shadow-lg py-1 hidden">
+<a class="block px-4 py-2 text-sm text-text-light dark:text-text-dark hover:bg-gray-100 dark:hover:bg-gray-600" href="#">Cerrar sesión</a>
+</div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 py-8">
+<div class="flex space-x-8">
+<aside class="w-1/4">
+<div class="bg-card-light dark:bg-card-dark p-4 rounded-lg border border-border-light dark:border-border-dark">
+<nav>
+<ul>
+<li class="mb-2"><a class="block px-4 py-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700" href="#">Gestion de Usuarios</a></li>
+<li class="mb-2"><a class="block px-4 py-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700" href="#">Gestion de Viviendas</a></li>
+<li class="mb-2"><a class="block px-4 py-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700" href="#">Gestion de Medidores</a></li>
+<li class="mb-2"><a class="block px-4 py-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700" href="#">Registro de lecturas</a></li>
+<li class="mb-2"><a class="block px-4 py-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700" href="#">Factura</a></li>
+<li class="mb-2"><a class="block px-4 py-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700" href="#">Pago</a></li>
+<li class="mb-2"><a class="block px-4 py-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700" href="#">Tarifa</a></li>
+<li class="mb-2"><a class="block px-4 py-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700" href="#">Reclamos</a></li>
+<li><a class="block px-4 py-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700" href="#">Notificaciones</a></li>
+</ul>
+</nav>
+</div>
+</aside>
+<section class="w-3/4">
+<div class="bg-card-light dark:bg-card-dark p-8 rounded-lg border border-border-light dark:border-border-dark">
+<h2 class="text-2xl font-semibold mb-6 text-center text-text-light dark:text-text-dark">Registro de Usuario</h2>
+<form>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="codigo_usuario">Código Usuario</label>
+<input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 shadow-sm focus:border-primary focus:ring-primary bg-white dark:bg-gray-700 text-text-light dark:text-text-dark sm:text-sm" id="codigo_usuario" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="nombres_apellidos">Nombres y apellidos</label>
+<input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 shadow-sm focus:border-primary focus:ring-primary bg-white dark:bg-gray-700 text-text-light dark:text-text-dark sm:text-sm" id="nombres_apellidos" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="documento_identidad">Documento de identidad</label>
+<input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 shadow-sm focus:border-primary focus:ring-primary bg-white dark:bg-gray-700 text-text-light dark:text-text-dark sm:text-sm" id="documento_identidad" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="correo_electronico">Correo electrónico</label>
+<input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 shadow-sm focus:border-primary focus:ring-primary bg-white dark:bg-gray-700 text-text-light dark:text-text-dark sm:text-sm" id="correo_electronico" type="email"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="clave_usuario">Clave de usuario</label>
+<input class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 shadow-sm focus:border-primary focus:ring-primary bg-white dark:bg-gray-700 text-text-light dark:text-text-dark sm:text-sm" id="clave_usuario" type="password"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="rol_usuario">Rol del usuario</label>
+<select class="mt-1 block w-full rounded-md border-gray-300 dark:border-gray-600 shadow-sm focus:border-primary focus:ring-primary bg-white dark:bg-gray-700 text-text-light dark:text-text-dark sm:text-sm" id="rol_usuario">
+<option>Elija una opción</option>
+<option>Administrador</option>
+<option>Técnico Cobrador</option>
+<option>Vecino</option>
+<option>Soporte</option>
+</select>
+</div>
+</div>
+<div class="flex justify-center mt-8 space-x-4">
+<button class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-8 rounded-md" type="submit">
+                                    ACEPTAR
+                                </button>
+<button class="bg-gray-500 hover:bg-gray-600 text-white font-bold py-2 px-8 rounded-md" type="button">
+                                    CANCELAR
+                                </button>
+</div>
+</form>
+</div>
+</section>
+</div>
+</main>
+<footer class="bg-background-light dark:bg-background-dark py-4">
+<div class="container mx-auto text-center text-sm text-gray-500 dark:text-gray-400">
+                Copyright 2025 ©
+            </div>
+</footer>
+</div>
+
+</body></html>
